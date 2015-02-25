@@ -5,15 +5,15 @@ This page is going to be an overview of the content available in the wiki.
 ### Content 
 
 - [Rules](https://github.com/kphongph/nodejs-twitterdict/wiki/Rules) (Contributing, Usage of Code, etc)
-- Project Overview
+- [Project Overview](https://github.com/taralparker/nodejs-twitterdict/wiki/Project-Overview)
     - Problem Statement and Goals
     - Solution
     - Conclusions
     - Ongoing Progress
-- Documentation
+- [Documentation](https://github.com/taralparker/nodejs-twitterdict/wiki/Documentation)
     - General Structure
     - File/Class Documentation
-- Development and Planning
+- [Development and Planning](https://github.com/taralparker/nodejs-twitterdict/wiki/Development-and-Planning)
     - Current Features (and status)
     - Planned Features or Ideas
     - Ongoing Work
