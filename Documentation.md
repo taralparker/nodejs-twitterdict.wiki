@@ -15,7 +15,7 @@ NOTES:
     * log
 * db_config (.js)
 * g_count (.js)
-* g_page (.js)
+* [g_page (.js)](https://github.com/taralparker/nodejs-twitterdict/wiki/g_page-(.js))
 * getCoreferenceDict (.js)
 * getTwitterDataSet (.js)
 * google_dict (.js)
