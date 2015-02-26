@@ -3,7 +3,7 @@ The idea here is to document how every part of the project works so it can be mo
 ### Class/File Documentation
 
 * **lib**
-    * [google](https://github.com/taralparker/nodejs-twitterdict/wiki/google-(.js) (.js)
+    * [google (.js)](https://github.com/taralparker/nodejs-twitterdict/wiki/google-(.js))
 * **load**
     * load_content (.js)
     * load_json (.js)
