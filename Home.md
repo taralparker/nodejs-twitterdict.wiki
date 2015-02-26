@@ -4,7 +4,7 @@ This page is going to be an overview of the content available in the wiki.
 
 ### Content 
 
-- [Rules](https://github.com/kphongph/nodejs-twitterdict/wiki/Rules) (Contributing, Usage of Code, etc)
+- [Rules](https://github.com/taralparker/nodejs-twitterdict/wiki/Rules) (Contributing, Usage of Code, etc)
 - [Project Overview](https://github.com/taralparker/nodejs-twitterdict/wiki/Project-Overview)
     - Problem Statement and Goals
     - Solution
