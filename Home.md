@@ -11,7 +11,7 @@ This page is going to be an overview of the content available in the wiki.
     - Conclusions
     - Ongoing Progress
 - [Documentation](https://github.com/taralparker/nodejs-twitterdict/wiki/Documentation)
-    - General Structure
+    - Overall Issues
     - File/Class Documentation
 - [Development and Planning](https://github.com/taralparker/nodejs-twitterdict/wiki/Development-and-Planning)
     - Current Features (and status)
