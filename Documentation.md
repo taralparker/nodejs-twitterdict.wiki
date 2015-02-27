@@ -3,6 +3,13 @@ The idea here is to document how every part of the project works so it can be mo
 NOTES:
 - $ after a file means it needs to be revised. The words following say why.
 
+### Overall Issues
+
+- Nested Functions
+- Documentation
+- Single Responsibility Principle
+- It isn't modular enough.
+
 ### Class/File Documentation
 
 * **lib**
